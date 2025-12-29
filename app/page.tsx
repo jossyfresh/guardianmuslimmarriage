@@ -1,63 +1,145 @@
+"use client";
+
 import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+    <div
+      className="flex min-h-screen items-center justify-center font-sans"
+      style={{
+        background:
+          "radial-gradient(800px 400px at 10% 10%, rgba(25,113,73,0.06), transparent 10%), radial-gradient(700px 300px at 90% 90%, rgba(11,62,39,0.04), transparent 12%), #fdfdfd",
+        color: "#080708",
+      }}>
+      <main className="w-full max-w-3xl p-6 sm:p-12">
+        <div
+          className="mx-auto flex max-w-2xl flex-col items-center gap-6 rounded-2xl p-10"
+          style={{
+            backgroundColor: "#fafafa",
+            color: "#1d1d1d", // use tertiary for card text
+            border: "1px solid #c6c6c6",
+            boxShadow: "0 10px 30px rgba(22, 22, 22, 0.06)",
+            transform: "translateY(0)",
+          }}>
+          <div>
             <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+              src="/guardian-logo.svg"
+              alt="logo"
+              width={204}
+              height={204}
+              priority
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
+          <h1
+            className="text-center tracking-tight"
+            style={{ fontSize: "2.25rem", fontWeight: 800, color: "#197149" }}>
+            GUARDIAN MUSLIM MARRIAGE
+          </h1>
+
+          <div
+            style={{
+              height: 8,
+              width: 160,
+              borderRadius: 12,
+              background: "#197149",
+            }}
+          />
+
+          <span
+            style={{
+              marginTop: 6,
+              padding: "6px 14px",
+              borderRadius: 999,
+              backgroundColor: "#197149",
+              color: "#ffffff",
+              fontSize: "0.875rem",
+              fontWeight: 700,
+            }}>
+            Mobile App — Coming Soon
+          </span>
+
+          <p
+            className="text-center text-md max-w-xl"
+            style={{ color: "#1d1d1d", fontWeight: 700 }}>
+            We’re transitioning from a web-based platform to a full mobile app
+            experience.
+          </p>
+
+          <p
+            className="text-center text-md max-w-xl"
+            style={{ color: "#1d1d1d", fontWeight: 700 }}>
+            Please standby as we prepare to launch on the Google Play Store and
+            Apple App Store, InshaAllah.
+          </p>
+
+          {/* <div className="mt-6 flex w-full flex-col items-center gap-3 sm:flex-row sm:justify-center">
+            <a
+              href="mailto:information@guardianmuslimmarriage.com"
+              className="inline-flex items-center justify-center rounded-full px-5 py-3"
+              style={{
+                background: "#197149",
+                color: "#f8fafc",
+                fontWeight: 700,
+                textDecoration: "none",
+                boxShadow: "0 8px 20px rgba(25,113,73,0.16)",
+              }}>
+              Notify Me
+            </a>
+
+            <div className="flex gap-3">
+              <a
+                href="#"
+                className="inline-flex items-center rounded-full px-4 py-2"
+                style={{
+                  background: "#0b3e27",
+                  color: "#ffffff",
+                  fontWeight: 700,
+                  textDecoration: "none",
+                }}>
+                Play Store
+              </a>
+
+              <a
+                href="#"
+                className="inline-flex items-center rounded-full px-4 py-2"
+                style={{
+                  background: "#1d1d1d",
+                  color: "#ffffff",
+                  fontWeight: 700,
+                  textDecoration: "none",
+                }}>
+                App Store
+              </a>
+            </div>
+          </div> */}
+
+          <div className="mt-6 text-center space-y-2">
+            <p className="text-md">
+              For general inquiries, email:{" "}
+              <a
+                className="underline"
+                href="mailto:information@guardianmuslimmarriage.com"
+                style={{ color: "#1d1d1d", fontWeight: 700 }}>
+                information@guardianmuslimmarriage.com
+              </a>
+            </p>
+            <p className="text-md">
+              For investor inquiries, contact:{" "}
+              <a
+                className="underline"
+                href="mailto:ali@guardianmuslimmarriage.com"
+                style={{ color: "#1d1d1d", fontWeight: 700 }}>
+                ali@guardianmuslimmarriage.com
+              </a>
+            </p>
+          </div>
+
+          <p
+            className="mt-6 text-sm"
+            style={{ color: "#1d1d1d", fontWeight: 700 }}>
+            JazakAllah khair for your patience and support.
+          </p>
         </div>
       </main>
     </div>
