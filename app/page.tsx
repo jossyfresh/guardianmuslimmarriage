@@ -116,16 +116,7 @@ export default function Home() {
 
           <div className="mt-6 text-center space-y-2">
             <p className="text-md">
-              For general inquiries, email:{" "}
-              <a
-                className="underline"
-                href="mailto:information@guardianmuslimmarriage.com"
-                style={{ color: "#1d1d1d", fontWeight: 700 }}>
-                information@guardianmuslimmarriage.com
-              </a>
-            </p>
-            <p className="text-md">
-              For investor inquiries, contact:{" "}
+              For general and investor inquiries, contact:{" "}
               <a
                 className="underline"
                 href="mailto:ali@guardianmuslimmarriage.com"
